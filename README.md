@@ -87,3 +87,7 @@ cargo build --release
 ```
 
 The release zip is built by `scripts\package.ps1`. `DESIGN.md` describes how the audio engine, the DSP chain, and the interface work.
+
+## License
+
+LevelLimiting is released under the MIT License, which allows anyone to use, copy, modify, and distribute it as long as the copyright notice is kept. The full text is in [LICENSE](LICENSE). VB-CABLE and Voicemeeter are separate products by VB-Audio under their own licences, and neither is included in this project.
